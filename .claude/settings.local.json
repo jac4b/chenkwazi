@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/jcacossa/Dropbox/Chenkwazi/img)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images/PHOTO-2026-03-17-02-29-57.jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/flyer.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images2/PHOTO-2026-03-17-03-05-05.jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/falls.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images/PHOTO-2026-03-17-02-30-02.jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/hero.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images2/PHOTO-2026-03-17-03-05-02.jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/sunset-cruise.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images2/PHOTO-2026-03-17-03-05-01.jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/guide.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images/PHOTO-2026-03-17-02-30-17 \\(1\\).jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/birdwatch.jpg)",
+      "Bash(cp \"/Users/jcacossa/Dropbox/Chenkwazi/images/PHOTO-2026-03-17-02-30-19 \\(1\\).jpg\" /Users/jcacossa/Dropbox/Chenkwazi/img/village-group.jpg)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "Snyk",
+    "atlassian-mcp-server",
+    "chrome-devtools",
+    "fetch",
+    "google-maps-platform-code-assist",
+    "microsoft365"
+  ]
+}
